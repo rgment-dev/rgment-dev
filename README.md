@@ -30,7 +30,7 @@ Aplicaciones de escritorio gratis y de código abierto. Sin cuenta ni anuncios: 
     </td>
     <td align="center" width="33%">
       <a href="https://www.tabear.app/"><img src="https://rgment.dev/icons/tabear.png" width="72" height="72" alt="TaBear"/></a><br/>
-      <a href="https://github.com/rgdevment/LinkUnbound"><b>TaBear</b></a> <sub>(formerly LinkUnbound)</sub><br/>
+      <a href="https://github.com/rgment-dev/Tabear"><b>TaBear</b></a> <sub>(formerly LinkUnbound)</sub><br/>
       <sub>Choose which browser and profile opens every link, by site or by the app it came from.<br/>Windows · macOS · Linux (beta)</sub>
     </td>
   </tr>
