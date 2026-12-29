@@ -10,6 +10,12 @@
 <h3 align="center">Software out of conviction, not subscription.<br/>Software por convicción, no por suscripción.</h3>
 
 <p align="center">
+<b>Mario Hidalgo</b><br/>
+Senior full-stack developer since 2008 · <a href="https://rgment.dev/">rgment.dev</a><br/>
+Desarrollador Full Stack Senior desde 2008 · <a href="https://rgment.dev/es/">rgment.dev/es</a>
+</p>
+
+<p align="center">
 Free, open source desktop apps. No account, no ads: what they keep stays on your disk, unless you sync or share it.<br/>
 Aplicaciones de escritorio gratis y de código abierto. Sin cuenta ni anuncios: lo que guardan se queda en tu disco, salvo que lo sincronices o compartas.
 </p>
@@ -20,12 +26,12 @@ Aplicaciones de escritorio gratis y de código abierto. Sin cuenta ni anuncios: 
   <tr>
     <td align="center" width="33%">
       <a href="https://www.tisty.app/"><img src="https://rgment.dev/icons/tisty-mark.png" width="72" height="72" alt="Tisty"/></a><br/>
-      <a href="https://github.com/rgdevment/Tisty"><b>Tisty</b></a><br/>
+      <a href="https://github.com/rgment-dev/Tisty"><b>Tisty</b></a><br/>
       <sub>Shared working memory for you and your AI agent: notes, documents and tasks in local Markdown.<br/>Windows · macOS</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://www.copanda.app/"><img src="https://rgment.dev/icons/copanda.png" width="72" height="72" alt="CoPanda"/></a><br/>
-      <a href="https://github.com/rgdevment/CopyPaste"><b>CoPanda</b></a> <sub>(formerly CopyPaste)</sub><br/>
+      <a href="https://github.com/rgment-dev/CoPanda"><b>CoPanda</b></a> <sub>(formerly CopyPaste)</sub><br/>
       <sub>An extra thumb for your clipboard: a searchable history, even of the text in your screenshots.<br/>Windows · macOS</sub>
     </td>
     <td align="center" width="33%">
