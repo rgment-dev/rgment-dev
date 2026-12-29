@@ -7,41 +7,37 @@
   </a>
 </p>
 
-<h3 align="center">Software out of conviction, not subscription.<br/>Software por convicción, no por suscripción.</h3>
+<h3 align="center">Software out of conviction, not subscription.</h3>
 
 <p align="center">
-<b>Mario Hidalgo</b><br/>
-Senior full-stack developer since 2008 · <a href="https://rgment.dev/">rgment.dev</a><br/>
-Desarrollador Full Stack Senior desde 2008 · <a href="https://rgment.dev/es/">rgment.dev/es</a>
+I'm Mario Hidalgo, a senior full-stack developer building software since 2008.<br/>
+I make free, open source desktop apps that started as tools for myself.<br/>
+No account, no ads: what they keep stays on your disk, unless you sync or share it.
 </p>
-
-<p align="center">
-Free, open source desktop apps. No account, no ads: what they keep stays on your disk, unless you sync or share it.<br/>
-Aplicaciones de escritorio gratis y de código abierto. Sin cuenta ni anuncios: lo que guardan se queda en tu disco, salvo que lo sincronices o compartas.
-</p>
-
-<p align="center"><a href="https://rgment.dev/"><b>rgment.dev</b></a> · <a href="https://rgment.dev/es/">Español</a></p>
 
 <table align="center">
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://www.tisty.app/"><img src="https://rgment.dev/icons/tisty-mark.png" width="72" height="72" alt="Tisty"/></a><br/>
       <a href="https://github.com/rgment-dev/Tisty"><b>Tisty</b></a><br/>
-      <sub>Shared working memory for you and your AI agent: notes, documents and tasks in local Markdown.<br/>Windows · macOS</sub>
+      <sub>Shared working memory for you and your AI agent: notes, documents and tasks in local Markdown.</sub><br/>
+      <sub><b>Windows · macOS</b></sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://www.copanda.app/"><img src="https://rgment.dev/icons/copanda.png" width="72" height="72" alt="CoPanda"/></a><br/>
-      <a href="https://github.com/rgment-dev/CoPanda"><b>CoPanda</b></a> <sub>(formerly CopyPaste)</sub><br/>
-      <sub>An extra thumb for your clipboard: a searchable history, even of the text in your screenshots.<br/>Windows · macOS</sub>
+      <a href="https://github.com/rgment-dev/CoPanda"><b>CoPanda</b></a><br/>
+      <sub>An extra thumb for your clipboard: a searchable history, even of the text in your screenshots. Formerly CopyPaste.</sub><br/>
+      <sub><b>Windows · macOS</b></sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://www.tabear.app/"><img src="https://rgment.dev/icons/tabear.png" width="72" height="72" alt="TaBear"/></a><br/>
-      <a href="https://github.com/rgment-dev/Tabear"><b>TaBear</b></a> <sub>(formerly LinkUnbound)</sub><br/>
-      <sub>Choose which browser and profile opens every link, by site or by the app it came from.<br/>Windows · macOS · Linux (beta)</sub>
+      <a href="https://github.com/rgment-dev/Tabear"><b>TaBear</b></a><br/>
+      <sub>Choose which browser and profile opens every link, by site or by the app it came from. Formerly LinkUnbound.</sub><br/>
+      <sub><b>Windows · macOS · Linux (beta)</b></sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-<a href="https://rgment.dev/guides/">Guides</a> · <a href="https://rgment.dev/pricing/">Why it is free</a> · <a href="https://rgment.dev/support/">How to help</a>
+<a href="https://rgment.dev/"><b>rgment.dev</b></a> · <a href="https://rgment.dev/guides/">Guides</a> · <a href="https://rgment.dev/pricing/">Why it is free</a> · <a href="https://rgment.dev/support/">How to help</a>
 </p>
